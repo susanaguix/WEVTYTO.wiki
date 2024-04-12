@@ -30,4 +30,16 @@ Then, go to the folder containing all your fastq.gz files.
 
 `cd \path\to\yoursample\directory`
 
-Copy the corresponding script `ev_typing_nix.py` or `ev_typing_shaw.py` and the reference FASTA file into the same folder as your fastq.gz files to be analysed
+Copy the corresponding script `ev_typing_nix.py` or `ev_typing_shaw.py` and the reference FASTA file into the same folder as your fastq.gz files to be analysed. 
+
+Execute the script. 
+
+`python ev_typing_nix.py` 
+
+Or
+
+`python ev_typing_shaw.py`
+
+The script will run and a results file will be generated. 
+
+The scripts are set to use only 4 CPU cores. To increase the speed of the analysis, change the number of cores according to your CPU capabilities. 
